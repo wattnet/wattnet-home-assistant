@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.0](https://github.com/wattnet/wattnet-home-assistant/compare/v1.0.0...v1.0.0) (2026-11-29)
+
+
+### Documentation
+
+* describe the Marketplace installation steps in the README ([#29](https://github.com/wattnet/wattnet-home-assistant/issues/29)) ([0508620](https://github.com/wattnet/wattnet-home-assistant/commit/0508620ed879a892e503eb2bfe8ab1956dba86c6))
+* install from the Marketplace catalog and note how the dashboard hooks into Lovelace ([#31](https://github.com/wattnet/wattnet-home-assistant/issues/31)) ([7e6db22](https://github.com/wattnet/wattnet-home-assistant/commit/7e6db22497c79ffe2ae9fe7f786c7d31e3e289e8))
+
 ## 1.0.0 (2026-11-26)
 
 
