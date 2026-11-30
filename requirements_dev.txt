@@ -1,5 +1,5 @@
 -r requirements_test.txt
-tox>=4.67.15
+tox>=4.67.16
 pre-commit>=4.7.0
 ruff>=0.17.6
 bandit>=1.9.4
