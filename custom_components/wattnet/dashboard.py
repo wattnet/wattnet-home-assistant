@@ -117,10 +117,10 @@ TEXTS: dict[str, dict[str, str]] = {
         "water_impact": "Water impact",
         "environmental_score": "Environmental score",
         "grid_carbon": "CO₂ emitted today",
-        "grid_water": "Water used today",
+        "grid_water": "Water consumed today",
         "grid_impact": "Water impact today",
         "grid_carbon_days": "CO₂ emitted per day",
-        "grid_water_days": "Water used per day",
+        "grid_water_days": "Water consumed per day",
         "hero": "Every kWh in {zone}",
         "hero_line": (
             "**{carbon} g** of CO₂ · **{water} L** of water · "
@@ -153,10 +153,10 @@ TEXTS: dict[str, dict[str, str]] = {
         "water_impact": "Impacto en agua",
         "environmental_score": "Puntuación ambiental",
         "grid_carbon": "CO₂ emitido hoy",
-        "grid_water": "Agua usada hoy",
+        "grid_water": "Agua consumida hoy",
         "grid_impact": "Impacto en agua hoy",
         "grid_carbon_days": "CO₂ emitido por día",
-        "grid_water_days": "Agua usada por día",
+        "grid_water_days": "Agua consumida por día",
         "hero": "Cada kWh en {zone}",
         "hero_line": (
             "**{carbon} g** de CO₂ · **{water} L** de agua · "
