@@ -38,8 +38,7 @@ DASHBOARD_TITLE = "Wattnet"
 # The footer of every page of the home dashboard. It is the same in every
 # language, since it is a legal notice.
 FOOTER_TAGLINE = (
-    "An open-source service for tracking the environmental footprint of "
-    "electricity across Europe."
+    "A service for tracking the environmental footprint of electricity across Europe."
 )
 FOOTER_LEGAL = "© 2026 Spanish National Research Council (CSIC). All rights reserved."
 # One row with two cells: the name and the description on the left and the

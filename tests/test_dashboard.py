@@ -290,7 +290,7 @@ def test_the_footer_has_the_name_and_description_on_the_left_and_the_copyright_r
     assert 'align="left"' in left and 'align="right"' in right
     assert '<a href="https://wattnet.eu">Wattnet</a>' in left  # the name links
     assert (
-        "An open-source service for tracking the environmental footprint of "
+        "A service for tracking the environmental footprint of "
         "electricity across Europe." in left
     )
     assert (
