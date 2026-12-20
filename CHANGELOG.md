@@ -1,5 +1,29 @@
 # Changelog
 
+## [1.0.0](https://github.com/wattnet/wattnet-home-assistant/compare/v1.0.0...v1.0.0) (2026-12-20)
+
+
+### Features
+
+* show in Repairs when the access level cuts the history imported ([#34](https://github.com/wattnet/wattnet-home-assistant/issues/34)) ([d127a0d](https://github.com/wattnet/wattnet-home-assistant/commit/d127a0d96a51ad842a124b3834be6708cb84a0ba))
+
+
+### Bug Fixes
+
+* say water consumption instead of water use ([#33](https://github.com/wattnet/wattnet-home-assistant/issues/33)) ([647a93c](https://github.com/wattnet/wattnet-home-assistant/commit/647a93cf5f9b8a18bc23544ba34b79525b4ac7fa))
+
+
+### Documentation
+
+* describe the Marketplace installation steps in the README ([#29](https://github.com/wattnet/wattnet-home-assistant/issues/29)) ([0508620](https://github.com/wattnet/wattnet-home-assistant/commit/0508620ed879a892e503eb2bfe8ab1956dba86c6))
+* install from the Marketplace catalog and note how the dashboard hooks into Lovelace ([#31](https://github.com/wattnet/wattnet-home-assistant/issues/31)) ([7e6db22](https://github.com/wattnet/wattnet-home-assistant/commit/7e6db22497c79ffe2ae9fe7f786c7d31e3e289e8))
+
+
+### Build System
+
+* **deps:** bump the dev-dependencies group with 2 updates ([#35](https://github.com/wattnet/wattnet-home-assistant/issues/35)) ([2bde0d8](https://github.com/wattnet/wattnet-home-assistant/commit/2bde0d83ec142451d9d8e3951271ca0be1e1e756))
+* **deps:** update tox requirement ([#32](https://github.com/wattnet/wattnet-home-assistant/issues/32)) ([947388e](https://github.com/wattnet/wattnet-home-assistant/commit/947388e35954501f66c862c415a562b958843419))
+
 ## 1.0.0 (2026-11-26)
 
 
